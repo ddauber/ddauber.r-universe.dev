@@ -2,5 +2,9 @@
   {
     "package": "r4np",
     "url": "https://github.com/ddauber/r4np"
+  },
+  {
+    "package": "pkginspectr",
+    "url": "https://github.com/ddauber/pkginspectr"
   }
 ]
